@@ -1,0 +1,3412 @@
+{
+  "version": 2,
+  "crawl": {
+    "file": "crawl/strala.ai.crawl.json",
+    "sha256": "129b0419d7030803135294a1171ff91e58829e48cbde6e5fed195a844928cd03"
+  },
+  "entities": {
+    "type:/": {
+      "kind": "type",
+      "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]",
+      "facts": [
+        "page HomePage",
+        "page HomePage opens ()",
+        "page HomePage url-shapes /",
+        "page HomePage doors click, read, verify",
+        "page HomePage settles 600",
+        "page HomePage title is \"Strala | Delivering Optimal Claims Outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/home/HomePage.java",
+          "line": 37,
+          "fact": "page HomePage",
+          "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/home/HomePage.java",
+          "line": 59,
+          "fact": "page HomePage opens ()",
+          "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/home/HomePage.java",
+          "line": 66,
+          "fact": "page HomePage url-shapes /",
+          "why": "the start page: always a page type of its own, since every test starts there [rules: start-page]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/home/HomePage.java",
+          "line": 37,
+          "fact": "page HomePage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/home/HomePage.java",
+          "line": 100,
+          "fact": "page HomePage settles 600",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/home/HomePage.java",
+          "line": 44,
+          "fact": "page HomePage title is \"Strala | Delivering Optimal Claims Outcomes\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "link:/:TPA_LINK": {
+      "kind": "link",
+      "why": "seen on /: \"End-to-end TPA services\" (./tpa); found by its address",
+      "facts": [
+        "page HomePage link TPA_LINK xpath //a[@href='./tpa']"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/home/HomeElements.java",
+          "line": 22,
+          "fact": "page HomePage link TPA_LINK xpath //a[@href='./tpa']",
+          "why": "seen on /: \"End-to-end TPA services\" (./tpa); found by its address"
+        }
+      ]
+    },
+    "link:/->/case-studies/*": {
+      "kind": "link",
+      "why": "seen on /: \"See case study\" (./case-studies/bellhop#hero)",
+      "facts": [
+        "page HomePage links-to CaseStudyPage clicking getCaseStudyLink",
+        "page HomePage helper getCaseStudyLink href \"./case-studies/\" + name + \"#hero\" match \"//a[@href=\" + literal(href) + \" or @href=\" + literal(decoded) + \"]\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/home/actions/HomeClickActions.java",
+          "line": 28,
+          "fact": "page HomePage links-to CaseStudyPage clicking getCaseStudyLink",
+          "why": "seen on /: \"See case study\" (./case-studies/bellhop#hero)"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/home/HomeElements.java",
+          "line": 55,
+          "fact": "page HomePage helper getCaseStudyLink href \"./case-studies/\" + name + \"#hero\" match \"//a[@href=\" + literal(href) + \" or @href=\" + literal(decoded) + \"]\"",
+          "why": "seen on /: \"See case study\" (./case-studies/bellhop#hero); its address holds name"
+        }
+      ]
+    },
+    "link:/->/tpa": {
+      "kind": "link",
+      "why": "seen on /: \"End-to-end TPA services\" (./tpa)",
+      "facts": [
+        "page HomePage links-to TpaPage clicking TPA_LINK"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/home/actions/HomeClickActions.java",
+          "line": 45,
+          "fact": "page HomePage links-to TpaPage clicking TPA_LINK",
+          "why": "seen on /: \"End-to-end TPA services\" (./tpa)"
+        }
+      ]
+    },
+    "type:/careers": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /contact-us, shares 39% of its layout) [rules: unlike-others]",
+      "facts": [
+        "page CareersPage",
+        "page CareersPage opens ()",
+        "page CareersPage url-shapes /careers",
+        "page CareersPage doors read, verify",
+        "page CareersPage settles 400",
+        "page CareersPage title is \"Strala | Delivering Optimal Claims Outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/careers/CareersPage.java",
+          "line": 35,
+          "fact": "page CareersPage",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 39% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/careers/CareersPage.java",
+          "line": 56,
+          "fact": "page CareersPage opens ()",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 39% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/careers/CareersPage.java",
+          "line": 63,
+          "fact": "page CareersPage url-shapes /careers",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 39% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/careers/CareersPage.java",
+          "line": 35,
+          "fact": "page CareersPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/careers/CareersPage.java",
+          "line": 98,
+          "fact": "page CareersPage settles 400",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/careers/CareersPage.java",
+          "line": 41,
+          "fact": "page CareersPage title is \"Strala | Delivering Optimal Claims Outcomes\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "type:/case-studies": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /contact-us, shares 83% of its layout) [rules: unlike-others]",
+      "facts": [
+        "page CaseStudiesPage",
+        "page CaseStudiesPage opens ()",
+        "page CaseStudiesPage url-shapes /case-studies",
+        "page CaseStudiesPage doors click, read, verify",
+        "page CaseStudiesPage settles 400",
+        "page CaseStudiesPage title is \"Strala | Delivering Optimal Claims Outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/case-studies",
+          "snapshot": "crawl/pages/case-studies.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudies/CaseStudiesPage.java",
+          "line": 37,
+          "fact": "page CaseStudiesPage",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 83% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudies/CaseStudiesPage.java",
+          "line": 59,
+          "fact": "page CaseStudiesPage opens ()",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 83% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudies/CaseStudiesPage.java",
+          "line": 66,
+          "fact": "page CaseStudiesPage url-shapes /case-studies",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 83% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudies/CaseStudiesPage.java",
+          "line": 37,
+          "fact": "page CaseStudiesPage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudies/CaseStudiesPage.java",
+          "line": 101,
+          "fact": "page CaseStudiesPage settles 400",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudies/CaseStudiesPage.java",
+          "line": 44,
+          "fact": "page CaseStudiesPage title is \"Strala | Delivering Optimal Claims Outcomes\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "link:/case-studies->/case-studies/*": {
+      "kind": "link",
+      "why": "seen on /case-studies: \"F o x q u i l t G e n e r a l L i a b i l i t y , P r o f e s s i o n a l L i a…\" (./case-studies/foxquilt)",
+      "facts": [
+        "page CaseStudiesPage links-to CaseStudyPage clicking getCaseStudyLink",
+        "page CaseStudiesPage helper getCaseStudyLink href \"./case-studies/\" + name match \"//a[@href=\" + literal(href) + \" or @href=\" + literal(decoded) + \"]\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/case-studies",
+          "snapshot": "crawl/pages/case-studies.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudies/actions/CaseStudiesClickActions.java",
+          "line": 27,
+          "fact": "page CaseStudiesPage links-to CaseStudyPage clicking getCaseStudyLink",
+          "why": "seen on /case-studies: \"F o x q u i l t G e n e r a l L i a b i l i t y , P r o f e s s i o n a l L i a…\" (./case-studies/foxquilt)"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudies/CaseStudiesElements.java",
+          "line": 51,
+          "fact": "page CaseStudiesPage helper getCaseStudyLink href \"./case-studies/\" + name match \"//a[@href=\" + literal(href) + \" or @href=\" + literal(decoded) + \"]\"",
+          "why": "seen on /case-studies: \"F o x q u i l t G e n e r a l L i a b i l i t y , P r o f e s s i o n a l L i a…\" (./case-studies/foxquilt); its address holds name"
+        }
+      ]
+    },
+    "type:/insights": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /contact-us, shares 85% of its layout) [rules: unlike-others]",
+      "facts": [
+        "page InsightsPage",
+        "page InsightsPage opens ()",
+        "page InsightsPage url-shapes /insights",
+        "page InsightsPage doors click, read, verify",
+        "page InsightsPage settles 600",
+        "page InsightsPage title is \"Strala | Delivering Optimal Claims Outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/insights",
+          "snapshot": "crawl/pages/insights.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insights/InsightsPage.java",
+          "line": 37,
+          "fact": "page InsightsPage",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 85% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insights/InsightsPage.java",
+          "line": 59,
+          "fact": "page InsightsPage opens ()",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 85% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insights/InsightsPage.java",
+          "line": 66,
+          "fact": "page InsightsPage url-shapes /insights",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 85% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insights/InsightsPage.java",
+          "line": 37,
+          "fact": "page InsightsPage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insights/InsightsPage.java",
+          "line": 101,
+          "fact": "page InsightsPage settles 600",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insights/InsightsPage.java",
+          "line": 44,
+          "fact": "page InsightsPage title is \"Strala | Delivering Optimal Claims Outcomes\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "link:/insights:AI_FIRST_ORGANIZATION_LINK": {
+      "kind": "link",
+      "why": "seen on /insights: \"Building the AI-First Claims Organization Slow cycle times, non-optimal payouts…\" (./ai-first-organization); found by its address",
+      "facts": [
+        "page InsightsPage link AI_FIRST_ORGANIZATION_LINK xpath //a[@href='./ai-first-organization']"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/insights",
+          "snapshot": "crawl/pages/insights.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insights/InsightsElements.java",
+          "line": 25,
+          "fact": "page InsightsPage link AI_FIRST_ORGANIZATION_LINK xpath //a[@href='./ai-first-organization']",
+          "why": "seen on /insights: \"Building the AI-First Claims Organization Slow cycle times, non-optimal payouts…\" (./ai-first-organization); found by its address"
+        }
+      ]
+    },
+    "link:/insights->/insights/*": {
+      "kind": "link",
+      "why": "seen on /insights: \"What Does It Mean To Build AI for Insurance? “AI for insurance” has become a ca…\" (./insights/building-ai-for-insurance)",
+      "facts": [
+        "page InsightsPage links-to InsightPage clicking getInsightLink",
+        "page InsightsPage helper getInsightLink href \"./insights/\" + name match \"//a[@href=\" + literal(href) + \" or @href=\" + literal(decoded) + \"]\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/insights",
+          "snapshot": "crawl/pages/insights.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insights/actions/InsightsClickActions.java",
+          "line": 28,
+          "fact": "page InsightsPage links-to InsightPage clicking getInsightLink",
+          "why": "seen on /insights: \"What Does It Mean To Build AI for Insurance? “AI for insurance” has become a ca…\" (./insights/building-ai-for-insurance)"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insights/InsightsElements.java",
+          "line": 59,
+          "fact": "page InsightsPage helper getInsightLink href \"./insights/\" + name match \"//a[@href=\" + literal(href) + \" or @href=\" + literal(decoded) + \"]\"",
+          "why": "seen on /insights: \"What Does It Mean To Build AI for Insurance? “AI for insurance” has become a ca…\" (./insights/building-ai-for-insurance); its address holds name"
+        }
+      ]
+    },
+    "link:/insights->/ai-first-organization": {
+      "kind": "link",
+      "why": "seen on /insights: \"Building the AI-First Claims Organization Slow cycle times, non-optimal payouts…\" (./ai-first-organization)",
+      "facts": [
+        "page InsightsPage links-to AiFirstOrganizationPage clicking AI_FIRST_ORGANIZATION_LINK"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/insights",
+          "snapshot": "crawl/pages/insights.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insights/actions/InsightsClickActions.java",
+          "line": 48,
+          "fact": "page InsightsPage links-to AiFirstOrganizationPage clicking AI_FIRST_ORGANIZATION_LINK",
+          "why": "seen on /insights: \"Building the AI-First Claims Organization Slow cycle times, non-optimal payouts…\" (./ai-first-organization)"
+        }
+      ]
+    },
+    "type:/media": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /contact-us, shares 81% of its layout) [rules: unlike-others]",
+      "facts": [
+        "page MediaPage",
+        "page MediaPage opens ()",
+        "page MediaPage url-shapes /media",
+        "page MediaPage doors read, verify",
+        "page MediaPage settles 400",
+        "page MediaPage title is \"Strala | Delivering Optimal Claims Outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/media",
+          "snapshot": "crawl/pages/media.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/media/MediaPage.java",
+          "line": 35,
+          "fact": "page MediaPage",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 81% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/media/MediaPage.java",
+          "line": 56,
+          "fact": "page MediaPage opens ()",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 81% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/media/MediaPage.java",
+          "line": 63,
+          "fact": "page MediaPage url-shapes /media",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 81% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/media/MediaPage.java",
+          "line": 35,
+          "fact": "page MediaPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/media/MediaPage.java",
+          "line": 97,
+          "fact": "page MediaPage settles 400",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/media/MediaPage.java",
+          "line": 41,
+          "fact": "page MediaPage title is \"Strala | Delivering Optimal Claims Outcomes\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "type:/contact-us": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /ai-first-organization, shares 92% of its layout) [rules: unlike-others]",
+      "facts": [
+        "page ContactUsPage",
+        "page ContactUsPage opens ()",
+        "page ContactUsPage url-shapes /contact-us",
+        "page ContactUsPage doors read, verify",
+        "page ContactUsPage settles 3000",
+        "page ContactUsPage title is \"Strala | Delivering Optimal Claims Outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/contact-us",
+          "snapshot": "crawl/pages/contact-us.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/contactus/ContactUsPage.java",
+          "line": 35,
+          "fact": "page ContactUsPage",
+          "why": "no other page read is enough like it (the closest, /ai-first-organization, shares 92% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/contactus/ContactUsPage.java",
+          "line": 56,
+          "fact": "page ContactUsPage opens ()",
+          "why": "no other page read is enough like it (the closest, /ai-first-organization, shares 92% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/contactus/ContactUsPage.java",
+          "line": 63,
+          "fact": "page ContactUsPage url-shapes /contact-us",
+          "why": "no other page read is enough like it (the closest, /ai-first-organization, shares 92% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/contactus/ContactUsPage.java",
+          "line": 35,
+          "fact": "page ContactUsPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/contactus/ContactUsPage.java",
+          "line": 98,
+          "fact": "page ContactUsPage settles 3000",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/contactus/ContactUsPage.java",
+          "line": 41,
+          "fact": "page ContactUsPage title is \"Strala | Delivering Optimal Claims Outcomes\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "type:/privacy-policy": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /contact-us, shares 77% of its layout) [rules: unlike-others]",
+      "facts": [
+        "page PrivacyPolicyPage",
+        "page PrivacyPolicyPage opens ()",
+        "page PrivacyPolicyPage url-shapes /privacy-policy",
+        "page PrivacyPolicyPage doors read, verify",
+        "page PrivacyPolicyPage settles 400",
+        "page PrivacyPolicyPage title is \"Strala | Delivering Optimal Claims Outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 35,
+          "fact": "page PrivacyPolicyPage",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 77% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 56,
+          "fact": "page PrivacyPolicyPage opens ()",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 77% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 63,
+          "fact": "page PrivacyPolicyPage url-shapes /privacy-policy",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 77% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 35,
+          "fact": "page PrivacyPolicyPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 98,
+          "fact": "page PrivacyPolicyPage settles 400",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/privacypolicy/PrivacyPolicyPage.java",
+          "line": 41,
+          "fact": "page PrivacyPolicyPage title is \"Strala | Delivering Optimal Claims Outcomes\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "type:/tos": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /contact-us, shares 63% of its layout) [rules: unlike-others]",
+      "facts": [
+        "page TosPage",
+        "page TosPage opens ()",
+        "page TosPage url-shapes /tos",
+        "page TosPage doors read, verify",
+        "page TosPage settles 400",
+        "page TosPage title is \"Strala | Delivering Optimal Claims Outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/tos",
+          "snapshot": "crawl/pages/tos.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tos/TosPage.java",
+          "line": 35,
+          "fact": "page TosPage",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 63% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tos/TosPage.java",
+          "line": 56,
+          "fact": "page TosPage opens ()",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 63% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tos/TosPage.java",
+          "line": 63,
+          "fact": "page TosPage url-shapes /tos",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 63% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tos/TosPage.java",
+          "line": 35,
+          "fact": "page TosPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tos/TosPage.java",
+          "line": 97,
+          "fact": "page TosPage settles 400",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tos/TosPage.java",
+          "line": 41,
+          "fact": "page TosPage title is \"Strala | Delivering Optimal Claims Outcomes\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "type:/company": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /contact-us, shares 42% of its layout) [rules: unlike-others]",
+      "facts": [
+        "page CompanyPage",
+        "page CompanyPage opens ()",
+        "page CompanyPage url-shapes /company",
+        "page CompanyPage doors read, verify",
+        "page CompanyPage settles 400",
+        "page CompanyPage title is \"Strala | Delivering Optimal Claims Outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/company",
+          "snapshot": "crawl/pages/company.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/company/CompanyPage.java",
+          "line": 35,
+          "fact": "page CompanyPage",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 42% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/company/CompanyPage.java",
+          "line": 56,
+          "fact": "page CompanyPage opens ()",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 42% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/company/CompanyPage.java",
+          "line": 63,
+          "fact": "page CompanyPage url-shapes /company",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 42% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/company/CompanyPage.java",
+          "line": 35,
+          "fact": "page CompanyPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/company/CompanyPage.java",
+          "line": 98,
+          "fact": "page CompanyPage settles 400",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/company/CompanyPage.java",
+          "line": 41,
+          "fact": "page CompanyPage title is \"Strala | Delivering Optimal Claims Outcomes\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "type:/case-studies/*": {
+      "kind": "type",
+      "why": "its 3 pages read look alike (layout 93% the same) and share the address pattern /case-studies/*; joined by: no headings on either page, and the layouts agree (3 comparisons) [rules: family-by-address; layout-no-headings x3]",
+      "facts": [
+        "page CaseStudyPage",
+        "page CaseStudyPage opens (name)",
+        "page CaseStudyPage url-shapes /case-studies/*",
+        "page CaseStudyPage read /case-studies/automotive | /case-studies/foxquilt | /case-studies/bellhop",
+        "page CaseStudyPage doors read, verify",
+        "page CaseStudyPage settles 400"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/case-studies/automotive",
+          "snapshot": "crawl/pages/case-studies/automotive.html"
+        },
+        {
+          "url": "https://strala.ai/case-studies/foxquilt",
+          "snapshot": "crawl/pages/case-studies/foxquilt.html"
+        },
+        {
+          "url": "https://strala.ai/case-studies/bellhop",
+          "snapshot": "crawl/pages/case-studies/bellhop.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudy/CaseStudyPage.java",
+          "line": 39,
+          "fact": "page CaseStudyPage",
+          "why": "its 3 pages read look alike (layout 93% the same) and share the address pattern /case-studies/*; joined by: no headings on either page, and the layouts agree (3 comparisons) [rules: family-by-address; layout-no-headings x3]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudy/CaseStudyPage.java",
+          "line": 82,
+          "fact": "page CaseStudyPage opens (name)",
+          "why": "its 3 pages read look alike (layout 93% the same) and share the address pattern /case-studies/*; joined by: no headings on either page, and the layouts agree (3 comparisons) [rules: family-by-address; layout-no-headings x3]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudy/CaseStudyPage.java",
+          "line": 47,
+          "fact": "page CaseStudyPage url-shapes /case-studies/*",
+          "why": "its 3 pages read look alike (layout 93% the same) and share the address pattern /case-studies/*; joined by: no headings on either page, and the layouts agree (3 comparisons) [rules: family-by-address; layout-no-headings x3]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudy/CaseStudyPage.java",
+          "line": 52,
+          "fact": "page CaseStudyPage read /case-studies/automotive | /case-studies/foxquilt | /case-studies/bellhop",
+          "why": "its 3 pages read look alike (layout 93% the same) and share the address pattern /case-studies/*; joined by: no headings on either page, and the layouts agree (3 comparisons) [rules: family-by-address; layout-no-headings x3]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudy/CaseStudyPage.java",
+          "line": 39,
+          "fact": "page CaseStudyPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/casestudy/CaseStudyPage.java",
+          "line": 123,
+          "fact": "page CaseStudyPage settles 400",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        }
+      ]
+    },
+    "type:/insights/*": {
+      "kind": "type",
+      "why": "its 3 pages read look alike (layout 96% the same) and share the address pattern /insights/*; joined by: no headings on either page, and the layouts agree (3 comparisons) [rules: family-by-address; layout-no-headings x3]",
+      "facts": [
+        "page InsightPage",
+        "page InsightPage opens (name)",
+        "page InsightPage url-shapes /insights/*",
+        "page InsightPage read /insights/unit-economics-self-storage-tenant-protection-claims | /insights/ai-adoption-claims | /insights/building-ai-for-insurance",
+        "page InsightPage doors click, read, verify",
+        "page InsightPage settles 400"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/insights/unit-economics-self-storage-tenant-protection-claims",
+          "snapshot": "crawl/pages/insights/unit-economics-self-storage-tenant-protection-claims.html"
+        },
+        {
+          "url": "https://strala.ai/insights/ai-adoption-claims",
+          "snapshot": "crawl/pages/insights/ai-adoption-claims.html"
+        },
+        {
+          "url": "https://strala.ai/insights/building-ai-for-insurance",
+          "snapshot": "crawl/pages/insights/building-ai-for-insurance.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insight/InsightPage.java",
+          "line": 42,
+          "fact": "page InsightPage",
+          "why": "its 3 pages read look alike (layout 96% the same) and share the address pattern /insights/*; joined by: no headings on either page, and the layouts agree (3 comparisons) [rules: family-by-address; layout-no-headings x3]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insight/InsightPage.java",
+          "line": 87,
+          "fact": "page InsightPage opens (name)",
+          "why": "its 3 pages read look alike (layout 96% the same) and share the address pattern /insights/*; joined by: no headings on either page, and the layouts agree (3 comparisons) [rules: family-by-address; layout-no-headings x3]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insight/InsightPage.java",
+          "line": 51,
+          "fact": "page InsightPage url-shapes /insights/*",
+          "why": "its 3 pages read look alike (layout 96% the same) and share the address pattern /insights/*; joined by: no headings on either page, and the layouts agree (3 comparisons) [rules: family-by-address; layout-no-headings x3]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insight/InsightPage.java",
+          "line": 56,
+          "fact": "page InsightPage read /insights/unit-economics-self-storage-tenant-protection-claims | /insights/ai-adoption-claims | /insights/building-ai-for-insurance",
+          "why": "its 3 pages read look alike (layout 96% the same) and share the address pattern /insights/*; joined by: no headings on either page, and the layouts agree (3 comparisons) [rules: family-by-address; layout-no-headings x3]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insight/InsightPage.java",
+          "line": 42,
+          "fact": "page InsightPage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insight/InsightPage.java",
+          "line": 128,
+          "fact": "page InsightPage settles 400",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        }
+      ]
+    },
+    "link:/insights/*:AI_FIRST_ORGANIZATION_LINK": {
+      "kind": "link",
+      "why": "seen on /insights/unit-economics-self-storage-tenant-protection-claims: \"claims work should be split into judgment and production layers\" (../ai-first-organization); found by its address",
+      "facts": [
+        "page InsightPage link AI_FIRST_ORGANIZATION_LINK xpath //a[@href='../ai-first-organization']"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/insights/unit-economics-self-storage-tenant-protection-claims",
+          "snapshot": "crawl/pages/insights/unit-economics-self-storage-tenant-protection-claims.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insight/InsightElements.java",
+          "line": 25,
+          "fact": "page InsightPage link AI_FIRST_ORGANIZATION_LINK xpath //a[@href='../ai-first-organization']",
+          "why": "seen on /insights/unit-economics-self-storage-tenant-protection-claims: \"claims work should be split into judgment and production layers\" (../ai-first-organization); found by its address"
+        }
+      ]
+    },
+    "link:/insights/*->/ai-first-organization": {
+      "kind": "link",
+      "why": "seen on /insights/unit-economics-self-storage-tenant-protection-claims: \"claims work should be split into judgment and production layers\" (../ai-first-organization)",
+      "facts": [
+        "page InsightPage links-to AiFirstOrganizationPage clicking AI_FIRST_ORGANIZATION_LINK"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/insights/unit-economics-self-storage-tenant-protection-claims",
+          "snapshot": "crawl/pages/insights/unit-economics-self-storage-tenant-protection-claims.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/insight/actions/InsightClickActions.java",
+          "line": 26,
+          "fact": "page InsightPage links-to AiFirstOrganizationPage clicking AI_FIRST_ORGANIZATION_LINK",
+          "why": "seen on /insights/unit-economics-self-storage-tenant-protection-claims: \"claims work should be split into judgment and production layers\" (../ai-first-organization)"
+        }
+      ]
+    },
+    "type:/tpa": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /contact-us, shares 51% of its layout) [rules: unlike-others]",
+      "facts": [
+        "page TpaPage",
+        "page TpaPage opens ()",
+        "page TpaPage url-shapes /tpa",
+        "page TpaPage doors click, read, verify",
+        "page TpaPage settles 400",
+        "page TpaPage title is \"Strala | Delivering Optimal Claims Outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/tpa",
+          "snapshot": "crawl/pages/tpa.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tpa/TpaPage.java",
+          "line": 37,
+          "fact": "page TpaPage",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 51% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tpa/TpaPage.java",
+          "line": 59,
+          "fact": "page TpaPage opens ()",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 51% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tpa/TpaPage.java",
+          "line": 66,
+          "fact": "page TpaPage url-shapes /tpa",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 51% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tpa/TpaPage.java",
+          "line": 37,
+          "fact": "page TpaPage doors click, read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tpa/TpaPage.java",
+          "line": 100,
+          "fact": "page TpaPage settles 400",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tpa/TpaPage.java",
+          "line": 44,
+          "fact": "page TpaPage title is \"Strala | Delivering Optimal Claims Outcomes\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "link:/tpa->/case-studies/*": {
+      "kind": "link",
+      "why": "seen on /tpa: \"See case study\" (./case-studies/bellhop#hero)",
+      "facts": [
+        "page TpaPage links-to CaseStudyPage clicking getCaseStudyLink",
+        "page TpaPage helper getCaseStudyLink href \"./case-studies/\" + name + \"#hero\" match \"//a[@href=\" + literal(href) + \" or @href=\" + literal(decoded) + \"]\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/tpa",
+          "snapshot": "crawl/pages/tpa.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tpa/actions/TpaClickActions.java",
+          "line": 27,
+          "fact": "page TpaPage links-to CaseStudyPage clicking getCaseStudyLink",
+          "why": "seen on /tpa: \"See case study\" (./case-studies/bellhop#hero)"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/tpa/TpaElements.java",
+          "line": 51,
+          "fact": "page TpaPage helper getCaseStudyLink href \"./case-studies/\" + name + \"#hero\" match \"//a[@href=\" + literal(href) + \" or @href=\" + literal(decoded) + \"]\"",
+          "why": "seen on /tpa: \"See case study\" (./case-studies/bellhop#hero); its address holds name"
+        }
+      ]
+    },
+    "type:/ai-first-organization": {
+      "kind": "type",
+      "why": "no other page read is enough like it (the closest, /contact-us, shares 92% of its layout) [rules: unlike-others]",
+      "facts": [
+        "page AiFirstOrganizationPage",
+        "page AiFirstOrganizationPage opens ()",
+        "page AiFirstOrganizationPage url-shapes /ai-first-organization",
+        "page AiFirstOrganizationPage doors read, verify",
+        "page AiFirstOrganizationPage settles 400",
+        "page AiFirstOrganizationPage title is \"Strala | Delivering Optimal Claims Outcomes\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/ai-first-organization",
+          "snapshot": "crawl/pages/ai-first-organization.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/aifirstorganization/AiFirstOrganizationPage.java",
+          "line": 35,
+          "fact": "page AiFirstOrganizationPage",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 92% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/aifirstorganization/AiFirstOrganizationPage.java",
+          "line": 56,
+          "fact": "page AiFirstOrganizationPage opens ()",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 92% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/aifirstorganization/AiFirstOrganizationPage.java",
+          "line": 63,
+          "fact": "page AiFirstOrganizationPage url-shapes /ai-first-organization",
+          "why": "no other page read is enough like it (the closest, /contact-us, shares 92% of its layout) [rules: unlike-others]"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/aifirstorganization/AiFirstOrganizationPage.java",
+          "line": 35,
+          "fact": "page AiFirstOrganizationPage doors read, verify",
+          "why": "the doors its controls, links and forms give it, read and verify always, and any a person filled"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/aifirstorganization/AiFirstOrganizationPage.java",
+          "line": 98,
+          "fact": "page AiFirstOrganizationPage settles 400",
+          "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
+        },
+        {
+          "file": "src/main/java/ai/strala/tests/pages/aifirstorganization/AiFirstOrganizationPage.java",
+          "line": 41,
+          "fact": "page AiFirstOrganizationPage title is \"Strala | Delivering Optimal Claims Outcomes\"",
+          "why": "every page read of it had this title"
+        }
+      ]
+    },
+    "run:timings": {
+      "kind": "run",
+      "why": "each page load timed: the same rows in every framework",
+      "facts": [
+        "run timings columns test,page,path,ready_ms,first_byte_ms,dom_loaded_ms,load_ms,after_load_ms,crawl_after_load_ms,slow"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/core/Timings.java",
+          "line": 42,
+          "fact": "run timings columns test,page,path,ready_ms,first_byte_ms,dom_loaded_ms,load_ms,after_load_ms,crawl_after_load_ms,slow",
+          "why": "each page load timed: the same rows in every framework"
+        }
+      ]
+    },
+    "run:api-timings": {
+      "kind": "run",
+      "why": "each API call timed: the same rows in every framework",
+      "facts": [
+        "run api timings columns test,call,status,ms,previous_ms,slow"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/core/Timings.java",
+          "line": 52,
+          "fact": "run api timings columns test,call,status,ms,previous_ms,slow",
+          "why": "each API call timed: the same rows in every framework"
+        }
+      ]
+    },
+    "menu:header:/insights": {
+      "kind": "menu",
+      "why": "a side menu link seen on /, inside a dropdown",
+      "facts": [
+        "menu insights -> InsightsPage visits /insights"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 45,
+          "fact": "menu insights -> InsightsPage visits /insights",
+          "why": "a side menu link seen on /, inside a dropdown"
+        }
+      ]
+    },
+    "menu-link:header:/insights": {
+      "kind": "menu-link",
+      "why": "a side menu link seen on /, inside a dropdown; found by its address in the header",
+      "facts": [
+        "menu header INSIGHTS_LINK at /insights xpath //a[(@href='./insights') or (@href='../insights')]"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/HeaderElements.java",
+          "line": 18,
+          "fact": "menu header INSIGHTS_LINK at /insights xpath //a[(@href='./insights') or (@href='../insights')]",
+          "why": "a side menu link seen on /, inside a dropdown; found by its address in the header"
+        }
+      ]
+    },
+    "menu:header:/media": {
+      "kind": "menu",
+      "why": "a side menu link seen on /, inside a dropdown",
+      "facts": [
+        "menu media -> MediaPage visits /media"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 53,
+          "fact": "menu media -> MediaPage visits /media",
+          "why": "a side menu link seen on /, inside a dropdown"
+        }
+      ]
+    },
+    "menu-link:header:/media": {
+      "kind": "menu-link",
+      "why": "a side menu link seen on /, inside a dropdown; found by its address in the header",
+      "facts": [
+        "menu header MEDIA_LINK at /media xpath //a[(@href='./media') or (@href='../media')]"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/HeaderElements.java",
+          "line": 20,
+          "fact": "menu header MEDIA_LINK at /media xpath //a[(@href='./media') or (@href='../media')]",
+          "why": "a side menu link seen on /, inside a dropdown; found by its address in the header"
+        }
+      ]
+    },
+    "menu:header:/contact-us": {
+      "kind": "menu",
+      "why": "a side menu link seen on /",
+      "facts": [
+        "menu contactUs -> ContactUsPage clicks /contact-us"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 60,
+          "fact": "menu contactUs -> ContactUsPage clicks /contact-us",
+          "why": "a side menu link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/contact-us": {
+      "kind": "menu-link",
+      "why": "a side menu link seen on /; found by its address in the header",
+      "facts": [
+        "menu header SCHEDULE_A_CALL_LINK at /contact-us xpath //a[@href='/contact-us' or (contains(@href, '//') and substring-after(substring-after(@href, '//'), '/')='contact-us')]"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/HeaderElements.java",
+          "line": 22,
+          "fact": "menu header SCHEDULE_A_CALL_LINK at /contact-us xpath //a[@href='/contact-us' or (contains(@href, '//') and substring-after(substring-after(@href, '//'), '/')='contact-us')]",
+          "why": "a side menu link seen on /; found by its address in the header"
+        }
+      ]
+    },
+    "menu:header:/case-studies": {
+      "kind": "menu",
+      "why": "a side menu link seen on /",
+      "facts": [
+        "menu caseStudies -> CaseStudiesPage clicks /case-studies"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 67,
+          "fact": "menu caseStudies -> CaseStudiesPage clicks /case-studies",
+          "why": "a side menu link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/case-studies": {
+      "kind": "menu-link",
+      "why": "a side menu link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu header CASE_STUDIES_LINK at /case-studies role link \"Case studies\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/HeaderElements.java",
+          "line": 26,
+          "fact": "menu header CASE_STUDIES_LINK at /case-studies role link \"Case studies\"",
+          "why": "a side menu link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "menu:header:/privacy-policy": {
+      "kind": "menu",
+      "why": "a side menu link seen on /",
+      "facts": [
+        "menu privacyPolicy -> PrivacyPolicyPage clicks /privacy-policy"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 74,
+          "fact": "menu privacyPolicy -> PrivacyPolicyPage clicks /privacy-policy",
+          "why": "a side menu link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/privacy-policy": {
+      "kind": "menu-link",
+      "why": "a side menu link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu header PRIVACY_POLICY_LINK at /privacy-policy role link \"Privacy policy\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/HeaderElements.java",
+          "line": 29,
+          "fact": "menu header PRIVACY_POLICY_LINK at /privacy-policy role link \"Privacy policy\"",
+          "why": "a side menu link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "menu:header:/tos": {
+      "kind": "menu",
+      "why": "a side menu link seen on /",
+      "facts": [
+        "menu tos -> TosPage clicks /tos"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 81,
+          "fact": "menu tos -> TosPage clicks /tos",
+          "why": "a side menu link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/tos": {
+      "kind": "menu-link",
+      "why": "a side menu link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu header TERMS_OF_SERVICE_LINK at /tos role link \"Terms of service\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/HeaderElements.java",
+          "line": 33,
+          "fact": "menu header TERMS_OF_SERVICE_LINK at /tos role link \"Terms of service\"",
+          "why": "a side menu link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "menu:header:/company": {
+      "kind": "menu",
+      "why": "a side menu link seen on /",
+      "facts": [
+        "menu company -> CompanyPage clicks /company"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 88,
+          "fact": "menu company -> CompanyPage clicks /company",
+          "why": "a side menu link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/company": {
+      "kind": "menu-link",
+      "why": "a side menu link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu header COMPANY_LINK at /company role link \"Company\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/HeaderElements.java",
+          "line": 37,
+          "fact": "menu header COMPANY_LINK at /company role link \"Company\"",
+          "why": "a side menu link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "menu:header:/careers": {
+      "kind": "menu",
+      "why": "a side menu link seen on /",
+      "facts": [
+        "menu careers -> CareersPage clicks /careers"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 95,
+          "fact": "menu careers -> CareersPage clicks /careers",
+          "why": "a side menu link seen on /"
+        }
+      ]
+    },
+    "menu-link:header:/careers": {
+      "kind": "menu-link",
+      "why": "a side menu link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it",
+      "facts": [
+        "menu header CAREERS_LINK at /careers role link \"Careers\""
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/HeaderElements.java",
+          "line": 40,
+          "fact": "menu header CAREERS_LINK at /careers role link \"Careers\"",
+          "why": "a side menu link seen on /; found by its role and name, exact: the crawl found exactly one on every page that must show it"
+        }
+      ]
+    },
+    "menu:header:/": {
+      "kind": "menu",
+      "why": "a side menu link seen on /careers, inside a dropdown",
+      "facts": [
+        "menu home -> HomePage visits /"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/actions/HeaderNavigableActions.java",
+          "line": 103,
+          "fact": "menu home -> HomePage visits /",
+          "why": "a side menu link seen on /careers, inside a dropdown"
+        }
+      ]
+    },
+    "menu-link:header:/": {
+      "kind": "menu-link",
+      "why": "a side menu link seen on /careers, inside a dropdown; found by its address in the header",
+      "facts": [
+        "menu header PAGE_LINK at / xpath //a[(@href='./') or (@href='../')]"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/pages/header/HeaderElements.java",
+          "line": 43,
+          "fact": "menu header PAGE_LINK at / xpath //a[(@href='./') or (@href='../')]",
+          "why": "a side menu link seen on /careers, inside a dropdown; found by its address in the header"
+        }
+      ]
+    },
+    "test:smoke:/": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke HomePage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 48,
+          "fact": "test smoke HomePage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/careers": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke CareersPage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 56,
+          "fact": "test smoke CareersPage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/case-studies": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke CaseStudiesPage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/case-studies",
+          "snapshot": "crawl/pages/case-studies.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 64,
+          "fact": "test smoke CaseStudiesPage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/insights": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke InsightsPage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/insights",
+          "snapshot": "crawl/pages/insights.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 72,
+          "fact": "test smoke InsightsPage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/media": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke MediaPage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/media",
+          "snapshot": "crawl/pages/media.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 80,
+          "fact": "test smoke MediaPage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/contact-us": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke ContactUsPage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/contact-us",
+          "snapshot": "crawl/pages/contact-us.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 88,
+          "fact": "test smoke ContactUsPage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/privacy-policy": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke PrivacyPolicyPage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 96,
+          "fact": "test smoke PrivacyPolicyPage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/tos": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke TosPage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/tos",
+          "snapshot": "crawl/pages/tos.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 104,
+          "fact": "test smoke TosPage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/company": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke CompanyPage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/company",
+          "snapshot": "crawl/pages/company.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 112,
+          "fact": "test smoke CompanyPage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/case-studies/*": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 3 of 3 crawled examples",
+      "facts": [
+        "test smoke CaseStudyPage opens 3 of 3 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/case-studies/automotive",
+          "snapshot": "crawl/pages/case-studies/automotive.html"
+        },
+        {
+          "url": "https://strala.ai/case-studies/foxquilt",
+          "snapshot": "crawl/pages/case-studies/foxquilt.html"
+        },
+        {
+          "url": "https://strala.ai/case-studies/bellhop",
+          "snapshot": "crawl/pages/case-studies/bellhop.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 115,
+          "fact": "test smoke CaseStudyPage opens 3 of 3 proof loaded",
+          "why": "every page type gets a smoke test; it opens 3 of 3 crawled examples"
+        }
+      ]
+    },
+    "test:smoke:/insights/*": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 3 of 3 crawled examples",
+      "facts": [
+        "test smoke InsightPage opens 3 of 3 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/insights/unit-economics-self-storage-tenant-protection-claims",
+          "snapshot": "crawl/pages/insights/unit-economics-self-storage-tenant-protection-claims.html"
+        },
+        {
+          "url": "https://strala.ai/insights/ai-adoption-claims",
+          "snapshot": "crawl/pages/insights/ai-adoption-claims.html"
+        },
+        {
+          "url": "https://strala.ai/insights/building-ai-for-insurance",
+          "snapshot": "crawl/pages/insights/building-ai-for-insurance.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 128,
+          "fact": "test smoke InsightPage opens 3 of 3 proof loaded",
+          "why": "every page type gets a smoke test; it opens 3 of 3 crawled examples"
+        }
+      ]
+    },
+    "test:smoke:/tpa": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke TpaPage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/tpa",
+          "snapshot": "crawl/pages/tpa.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 146,
+          "fact": "test smoke TpaPage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:smoke:/ai-first-organization": {
+      "kind": "test",
+      "why": "every page type gets a smoke test; it opens 1 of 1 crawled example",
+      "facts": [
+        "test smoke AiFirstOrganizationPage opens 1 of 1 proof loaded"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/ai-first-organization",
+          "snapshot": "crawl/pages/ai-first-organization.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 154,
+          "fact": "test smoke AiFirstOrganizationPage opens 1 of 1 proof loaded",
+          "why": "every page type gets a smoke test; it opens 1 of 1 crawled example"
+        }
+      ]
+    },
+    "test:menu:header:/insights": {
+      "kind": "test",
+      "why": "the side menu link \"Insights\", hidden, and nothing that opens it was seen: its address is asked",
+      "facts": [
+        "test menu answer /insights"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/MenuTest.java",
+          "line": 34,
+          "fact": "test menu answer /insights",
+          "why": "the side menu link \"Insights\", hidden, and nothing that opens it was seen: its address is asked"
+        }
+      ]
+    },
+    "test:menu:header:/media": {
+      "kind": "test",
+      "why": "the side menu link \"Media\", hidden, and nothing that opens it was seen: its address is asked",
+      "facts": [
+        "test menu answer /media"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/MenuTest.java",
+          "line": 42,
+          "fact": "test menu answer /media",
+          "why": "the side menu link \"Media\", hidden, and nothing that opens it was seen: its address is asked"
+        }
+      ]
+    },
+    "test:menu:header:/contact-us": {
+      "kind": "test",
+      "why": "the side menu link \"Schedule a call\", hidden, and nothing that opens it was seen: its address is asked",
+      "facts": [
+        "test menu answer /contact-us"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/MenuTest.java",
+          "line": 50,
+          "fact": "test menu answer /contact-us",
+          "why": "the side menu link \"Schedule a call\", hidden, and nothing that opens it was seen: its address is asked"
+        }
+      ]
+    },
+    "test:menu:header:/case-studies": {
+      "kind": "test",
+      "why": "the side menu link \"Case studies\", hidden, and nothing that opens it was seen: its address is asked",
+      "facts": [
+        "test menu answer /case-studies"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/MenuTest.java",
+          "line": 58,
+          "fact": "test menu answer /case-studies",
+          "why": "the side menu link \"Case studies\", hidden, and nothing that opens it was seen: its address is asked"
+        }
+      ]
+    },
+    "test:menu:header:/privacy-policy": {
+      "kind": "test",
+      "why": "the side menu link \"Privacy policy\", hidden, and nothing that opens it was seen: its address is asked",
+      "facts": [
+        "test menu answer /privacy-policy"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/MenuTest.java",
+          "line": 66,
+          "fact": "test menu answer /privacy-policy",
+          "why": "the side menu link \"Privacy policy\", hidden, and nothing that opens it was seen: its address is asked"
+        }
+      ]
+    },
+    "test:menu:header:/tos": {
+      "kind": "test",
+      "why": "the side menu link \"Terms of service\", hidden, and nothing that opens it was seen: its address is asked",
+      "facts": [
+        "test menu answer /tos"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/MenuTest.java",
+          "line": 74,
+          "fact": "test menu answer /tos",
+          "why": "the side menu link \"Terms of service\", hidden, and nothing that opens it was seen: its address is asked"
+        }
+      ]
+    },
+    "test:menu:header:/company": {
+      "kind": "test",
+      "why": "the side menu link \"Company\", hidden, and nothing that opens it was seen: its address is asked",
+      "facts": [
+        "test menu answer /company"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/MenuTest.java",
+          "line": 82,
+          "fact": "test menu answer /company",
+          "why": "the side menu link \"Company\", hidden, and nothing that opens it was seen: its address is asked"
+        }
+      ]
+    },
+    "test:menu:header:/careers": {
+      "kind": "test",
+      "why": "the side menu link \"Careers\", hidden, and nothing that opens it was seen: its address is asked",
+      "facts": [
+        "test menu answer /careers"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/MenuTest.java",
+          "line": 90,
+          "fact": "test menu answer /careers",
+          "why": "the side menu link \"Careers\", hidden, and nothing that opens it was seen: its address is asked"
+        }
+      ]
+    },
+    "test:menu:header:/": {
+      "kind": "test",
+      "why": "the side menu link \"/\", hidden, and nothing that opens it was seen: its address is asked",
+      "facts": [
+        "test menu answer /"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/MenuTest.java",
+          "line": 98,
+          "fact": "test menu answer /",
+          "why": "the side menu link \"/\", hidden, and nothing that opens it was seen: its address is asked"
+        }
+      ]
+    },
+    "test:example:/": {
+      "kind": "test",
+      "why": "the worked example: it is the home page; a plain test written as a person would, nothing sent",
+      "facts": [
+        "test example HomePage() loads"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/HomeExampleTest.java",
+          "line": 29,
+          "fact": "test example HomePage() loads",
+          "why": "the worked example: it is the home page; a plain test written as a person would, nothing sent"
+        }
+      ]
+    },
+    "test:parts:/": {
+      "kind": "test",
+      "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown",
+      "facts": [
+        "test parts HomePage() has #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/",
+          "snapshot": "crawl/pages/index.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/SiteTest.java",
+          "line": 38,
+          "fact": "test parts HomePage() has #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]",
+          "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown"
+        }
+      ]
+    },
+    "test:parts:/careers": {
+      "kind": "test",
+      "why": "the crawl saw this page's in-page links lead to 2 parts of it; each is still there, its heading shown",
+      "facts": [
+        "test parts CareersPage() has #open-roles (//*[@id='open-roles'] | //a[@name='open-roles'][not(//*[@id='open-roles'])])[1] heading (//*[@id='open-roles'] | //a[@name='open-roles'][not(//*[@id='open-roles'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Open roles']; #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1] heading (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Claims Should Not Be This Broken.Come Fix Them.']"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/careers",
+          "snapshot": "crawl/pages/careers.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/SiteTest.java",
+          "line": 48,
+          "fact": "test parts CareersPage() has #open-roles (//*[@id='open-roles'] | //a[@name='open-roles'][not(//*[@id='open-roles'])])[1] heading (//*[@id='open-roles'] | //a[@name='open-roles'][not(//*[@id='open-roles'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Open roles']; #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1] heading (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Claims Should Not Be This Broken.Come Fix Them.']",
+          "why": "the crawl saw this page's in-page links lead to 2 parts of it; each is still there, its heading shown"
+        }
+      ]
+    },
+    "test:parts:/privacy-policy": {
+      "kind": "test",
+      "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown",
+      "facts": [
+        "test parts PrivacyPolicyPage() has #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/privacy-policy",
+          "snapshot": "crawl/pages/privacy-policy.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/SiteTest.java",
+          "line": 71,
+          "fact": "test parts PrivacyPolicyPage() has #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]",
+          "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown"
+        }
+      ]
+    },
+    "test:parts:/tos": {
+      "kind": "test",
+      "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown",
+      "facts": [
+        "test parts TosPage() has #hero-tos (//*[@id='hero-tos'] | //a[@name='hero-tos'][not(//*[@id='hero-tos'])])[1]"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/tos",
+          "snapshot": "crawl/pages/tos.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/SiteTest.java",
+          "line": 81,
+          "fact": "test parts TosPage() has #hero-tos (//*[@id='hero-tos'] | //a[@name='hero-tos'][not(//*[@id='hero-tos'])])[1]",
+          "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown"
+        }
+      ]
+    },
+    "test:parts:/company": {
+      "kind": "test",
+      "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown",
+      "facts": [
+        "test parts CompanyPage() has #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/company",
+          "snapshot": "crawl/pages/company.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/SiteTest.java",
+          "line": 92,
+          "fact": "test parts CompanyPage() has #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]",
+          "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown"
+        }
+      ]
+    },
+    "test:parts:/case-studies/*": {
+      "kind": "test",
+      "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown",
+      "facts": [
+        "test parts CaseStudyPage(\"automotive\") has #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/case-studies/automotive",
+          "snapshot": "crawl/pages/case-studies/automotive.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/SiteTest.java",
+          "line": 102,
+          "fact": "test parts CaseStudyPage(\"automotive\") has #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]",
+          "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown"
+        }
+      ]
+    },
+    "test:parts:/insights/*": {
+      "kind": "test",
+      "why": "the crawl saw this page's in-page links lead to 6 parts of it; each is still there, its heading shown",
+      "facts": [
+        "test parts InsightPage(\"unit-economics-self-storage-tenant-protection-claims\") has #summary (//*[@id='summary'] | //a[@name='summary'][not(//*[@id='summary'])])[1]; #section-1 (//*[@id='section-1'] | //a[@name='section-1'][not(//*[@id='section-1'])])[1] heading (//*[@id='section-1'] | //a[@name='section-1'][not(//*[@id='section-1'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Slowdown starts with inaccessible enrollment data']; #section-2 (//*[@id='section-2'] | //a[@name='section-2'][not(//*[@id='section-2'])])[1] heading (//*[@id='section-2'] | //a[@name='section-2'][not(//*[@id='section-2'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='What is done by the system and reviewed by the adjuster']; #section-3 (//*[@id='section-3'] | //a[@name='section-3'][not(//*[@id='section-3'])])[1] heading (//*[@id='section-3'] | //a[@name='section-3'][not(//*[@id='section-3'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='The file is the audit trail']; #section-4 (//*[@id='section-4'] | //a[@name='section-4'][not(//*[@id='section-4'])])[1]; #section-5 (//*[@id='section-5'] | //a[@name='section-5'][not(//*[@id='section-5'])])[1]"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/insights/unit-economics-self-storage-tenant-protection-claims",
+          "snapshot": "crawl/pages/insights/unit-economics-self-storage-tenant-protection-claims.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/SiteTest.java",
+          "line": 112,
+          "fact": "test parts InsightPage(\"unit-economics-self-storage-tenant-protection-claims\") has #summary (//*[@id='summary'] | //a[@name='summary'][not(//*[@id='summary'])])[1]; #section-1 (//*[@id='section-1'] | //a[@name='section-1'][not(//*[@id='section-1'])])[1] heading (//*[@id='section-1'] | //a[@name='section-1'][not(//*[@id='section-1'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='Slowdown starts with inaccessible enrollment data']; #section-2 (//*[@id='section-2'] | //a[@name='section-2'][not(//*[@id='section-2'])])[1] heading (//*[@id='section-2'] | //a[@name='section-2'][not(//*[@id='section-2'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='What is done by the system and reviewed by the adjuster']; #section-3 (//*[@id='section-3'] | //a[@name='section-3'][not(//*[@id='section-3'])])[1] heading (//*[@id='section-3'] | //a[@name='section-3'][not(//*[@id='section-3'])])[1]/descendant-or-self::*[self::h1 or self::h2 or self::h3 or self::h4 or self::h5 or self::h6 or @role='heading'][normalize-space(translate(translate(.,'\f\u000b','  '),'             \u2028\u2029  　\ufeff','                   '))='The file is the audit trail']; #section-4 (//*[@id='section-4'] | //a[@name='section-4'][not(//*[@id='section-4'])])[1]; #section-5 (//*[@id='section-5'] | //a[@name='section-5'][not(//*[@id='section-5'])])[1]",
+          "why": "the crawl saw this page's in-page links lead to 6 parts of it; each is still there, its heading shown"
+        }
+      ]
+    },
+    "test:parts:/tpa": {
+      "kind": "test",
+      "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown",
+      "facts": [
+        "test parts TpaPage() has #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]"
+      ],
+      "evidence": [
+        {
+          "url": "https://strala.ai/tpa",
+          "snapshot": "crawl/pages/tpa.html"
+        }
+      ],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/SiteTest.java",
+          "line": 150,
+          "fact": "test parts TpaPage() has #hero (//*[@id='hero'] | //a[@name='hero'][not(//*[@id='hero'])])[1]",
+          "why": "the crawl saw this page's in-page links lead to 1 part of it; each is still there, its heading shown"
+        }
+      ]
+    },
+    "test:not-found:/suite-builder-no-such-page-7e827c1c": {
+      "kind": "test",
+      "why": "an address that cannot exist, which the crawl asked: answered 404, or a page (a soft 404, filed as a bug)",
+      "facts": [
+        "test not-found /suite-builder-no-such-page-7e827c1c"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/GeneratedSmokeTest.java",
+          "line": 162,
+          "fact": "test not-found /suite-builder-no-such-page-7e827c1c",
+          "why": "an address that cannot exist, which the crawl asked: answered 404, or a page (a soft 404, filed as a bug)"
+        }
+      ]
+    },
+    "run:requests": {
+      "kind": "run",
+      "why": "a suite of the team's own site: no pause, and a request answered 429 asked again after each wait; a 429 to the last fails that test",
+      "facts": [
+        "requests paced 0 ms; at 429 asked again after 3000, 9000, 27000 ms"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/core/Pace.java",
+          "line": 23,
+          "fact": "requests paced 0 ms; at 429 asked again after 3000, 9000, 27000 ms",
+          "why": "a suite of the team's own site: no pause, and a request answered 429 asked again after each wait; a 429 to the last fails that test"
+        }
+      ]
+    },
+    "ci:github:quick": {
+      "kind": "ci",
+      "why": "on every push and pull request: the link report and every page type opening, in one browser",
+      "facts": [
+        "ci github quick http,smoke in chromium, started on manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/suite.yml",
+          "line": 45,
+          "fact": "ci github quick http,smoke in chromium, started on manual",
+          "why": "on every push and pull request: the link report and every page type opening, in one browser"
+        }
+      ]
+    },
+    "ci:github:stories": {
+      "kind": "ci",
+      "why": "the stories pipeline: when Jira calls it and when started by hand; on a push to main once the suite turns its runs on pushes on",
+      "facts": [
+        "ci github stories started on Jira, manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/stories.yml",
+          "line": 16,
+          "fact": "ci github stories started on Jira, manual",
+          "why": "the stories pipeline: when Jira calls it and when started by hand; on a push to main once the suite turns its runs on pushes on"
+        }
+      ]
+    },
+    "ci:github:full": {
+      "kind": "ci",
+      "why": "when started by hand: every test, in each browser (no nightly run)",
+      "facts": [
+        "ci github full chromium,firefox nightly never"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/suite.yml",
+          "line": 73,
+          "fact": "ci github full chromium,firefox nightly never",
+          "why": "when started by hand: every test, in each browser (no nightly run)"
+        }
+      ]
+    },
+    "ci:github:audit": {
+      "kind": "ci",
+      "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run",
+      "facts": [
+        "ci github audit in chromium"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".github/workflows/audit.yml",
+          "line": 36,
+          "fact": "ci github audit in chromium",
+          "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run"
+        }
+      ]
+    },
+    "ci:gitlab:quick": {
+      "kind": "ci",
+      "why": "on every push and pull request: the link report and every page type opening, in one browser",
+      "facts": [
+        "ci gitlab quick http,smoke in chromium, started on manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".gitlab-ci.yml",
+          "line": 31,
+          "fact": "ci gitlab quick http,smoke in chromium, started on manual",
+          "why": "on every push and pull request: the link report and every page type opening, in one browser"
+        }
+      ]
+    },
+    "ci:gitlab:full": {
+      "kind": "ci",
+      "why": "when started by hand: every test, in each browser (no nightly run)",
+      "facts": [
+        "ci gitlab full chromium,firefox nightly never"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".gitlab-ci.yml",
+          "line": 56,
+          "fact": "ci gitlab full chromium,firefox nightly never",
+          "why": "when started by hand: every test, in each browser (no nightly run)"
+        }
+      ]
+    },
+    "ci:gitlab:audit": {
+      "kind": "ci",
+      "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run",
+      "facts": [
+        "ci gitlab audit in chromium"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": ".gitlab-ci.yml",
+          "line": 135,
+          "fact": "ci gitlab audit in chromium",
+          "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run"
+        }
+      ]
+    },
+    "ci:azure:quick": {
+      "kind": "ci",
+      "why": "on every push and pull request: the link report and every page type opening, in one browser",
+      "facts": [
+        "ci azure quick http,smoke in chromium, started on manual"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "azure-pipelines.yml",
+          "line": 40,
+          "fact": "ci azure quick http,smoke in chromium, started on manual",
+          "why": "on every push and pull request: the link report and every page type opening, in one browser"
+        }
+      ]
+    },
+    "ci:azure:full": {
+      "kind": "ci",
+      "why": "when started by hand: every test, in each browser (no nightly run)",
+      "facts": [
+        "ci azure full chromium,firefox nightly never"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "azure-pipelines.yml",
+          "line": 74,
+          "fact": "ci azure full chromium,firefox nightly never",
+          "why": "when started by hand: every test, in each browser (no nightly run)"
+        }
+      ]
+    },
+    "ci:azure:audit": {
+      "kind": "ci",
+      "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run",
+      "facts": [
+        "ci azure audit in chromium"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "azure-audit.yml",
+          "line": 24,
+          "fact": "ci azure audit in chromium",
+          "why": "the audit's items asked again: a pipeline of its own, started by a person, in one browser, never on a push, a timer or the full run"
+        }
+      ]
+    },
+    "audit:SITE-07-1b5d3a76": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-07); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-07-1b5d3a76 \"<a href=\\\"./\\\">\" \"SITE-07 <a href=\\\"./\\\"> has nothing for a screen reader to say (on 11 pages)\": markup unnamed <a href=\"./\">; on / /careers /case-studies; of 11; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site07AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-07-1b5d3a76 \"<a href=\\\"./\\\">\" \"SITE-07 <a href=\\\"./\\\"> has nothing for a screen reader to say (on 11 pages)\": markup unnamed <a href=\"./\">; on / /careers /case-studies; of 11; softer",
+          "why": "the crawl found it (SITE-07); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-07-4d4fa4a4": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-07); a test re-checks it softly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-07-4d4fa4a4 \"<a href=\\\"../\\\">\" \"SITE-07 <a href=\\\"../\\\"> has nothing for a screen reader to say (on 6 pages)\": markup unnamed <a href=\"../\">; on /case-studies/automotive /insights/unit-economics-self-storage-tenant-protection-claims /case-studies/foxquilt; of 6; softer"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site07AuditTest.java",
+          "line": 40,
+          "fact": "audit SITE-07-4d4fa4a4 \"<a href=\\\"../\\\">\" \"SITE-07 <a href=\\\"../\\\"> has nothing for a screen reader to say (on 6 pages)\": markup unnamed <a href=\"../\">; on /case-studies/automotive /insights/unit-economics-self-storage-tenant-protection-claims /case-studies/foxquilt; of 6; softer",
+          "why": "the crawl found it (SITE-07); a test re-checks it softly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-01b46819": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-01b46819 \"/insights/building-ai-for-insurance\" \"SITE-15 /insights/building-ai-for-insurance has no main heading (h1) with words\": markup h1; on /insights/building-ai-for-insurance"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-15-01b46819 \"/insights/building-ai-for-insurance\" \"SITE-15 /insights/building-ai-for-insurance has no main heading (h1) with words\": markup h1; on /insights/building-ai-for-insurance",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-02130d0a": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-02130d0a \"/tos\" \"SITE-15 /tos has no main heading (h1) with words\": markup h1; on /tos"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 40,
+          "fact": "audit SITE-15-02130d0a \"/tos\" \"SITE-15 /tos has no main heading (h1) with words\": markup h1; on /tos",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-036e4fbf": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-036e4fbf \"/contact-us\" \"SITE-15 /contact-us has no main heading (h1) with words\": markup h1; on /contact-us"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 49,
+          "fact": "audit SITE-15-036e4fbf \"/contact-us\" \"SITE-15 /contact-us has no main heading (h1) with words\": markup h1; on /contact-us",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-14f00b51": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-14f00b51 \"/insights\" \"SITE-15 /insights has no main heading (h1) with words\": markup h1; on /insights"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 58,
+          "fact": "audit SITE-15-14f00b51 \"/insights\" \"SITE-15 /insights has no main heading (h1) with words\": markup h1; on /insights",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-3b8f626a": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-3b8f626a \"/media\" \"SITE-15 /media has no main heading (h1) with words\": markup h1; on /media"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 67,
+          "fact": "audit SITE-15-3b8f626a \"/media\" \"SITE-15 /media has no main heading (h1) with words\": markup h1; on /media",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-46598c6d": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-46598c6d \"/case-studies\" \"SITE-15 /case-studies has no main heading (h1) with words\": markup h1; on /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 76,
+          "fact": "audit SITE-15-46598c6d \"/case-studies\" \"SITE-15 /case-studies has no main heading (h1) with words\": markup h1; on /case-studies",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-6f2df19c": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-6f2df19c \"/tpa\" \"SITE-15 /tpa has no main heading (h1) with words\": markup h1; on /tpa"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 85,
+          "fact": "audit SITE-15-6f2df19c \"/tpa\" \"SITE-15 /tpa has no main heading (h1) with words\": markup h1; on /tpa",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-70ed2cd3": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-70ed2cd3 \"/careers\" \"SITE-15 /careers has no main heading (h1) with words\": markup h1; on /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 94,
+          "fact": "audit SITE-15-70ed2cd3 \"/careers\" \"SITE-15 /careers has no main heading (h1) with words\": markup h1; on /careers",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-74f42fb2": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-74f42fb2 \"/ai-first-organization\" \"SITE-15 /ai-first-organization has no main heading (h1) with words\": markup h1; on /ai-first-organization"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 103,
+          "fact": "audit SITE-15-74f42fb2 \"/ai-first-organization\" \"SITE-15 /ai-first-organization has no main heading (h1) with words\": markup h1; on /ai-first-organization",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-8357c236": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-8357c236 \"/case-studies/foxquilt\" \"SITE-15 /case-studies/foxquilt has no main heading (h1) with words\": markup h1; on /case-studies/foxquilt"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 113,
+          "fact": "audit SITE-15-8357c236 \"/case-studies/foxquilt\" \"SITE-15 /case-studies/foxquilt has no main heading (h1) with words\": markup h1; on /case-studies/foxquilt",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-aa69c139": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-aa69c139 \"/insights/unit-economics-self-storage-tenant-protection-claims\" \"SITE-15 /insights/unit-economics-self-storage-tenant-protection-claims has no main heading (h1) with words\": markup h1; on /insights/unit-economics-self-storage-tenant-protection-claims"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 125,
+          "fact": "audit SITE-15-aa69c139 \"/insights/unit-economics-self-storage-tenant-protection-claims\" \"SITE-15 /insights/unit-economics-self-storage-tenant-protection-claims has no main heading (h1) with words\": markup h1; on /insights/unit-economics-self-storage-tenant-protection-claims",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-acbdd8d5": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-acbdd8d5 \"/case-studies/automotive\" \"SITE-15 /case-studies/automotive has no main heading (h1) with words\": markup h1; on /case-studies/automotive"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 135,
+          "fact": "audit SITE-15-acbdd8d5 \"/case-studies/automotive\" \"SITE-15 /case-studies/automotive has no main heading (h1) with words\": markup h1; on /case-studies/automotive",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-b672af3b": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-b672af3b \"/company\" \"SITE-15 /company has no main heading (h1) with words\": markup h1; on /company"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 145,
+          "fact": "audit SITE-15-b672af3b \"/company\" \"SITE-15 /company has no main heading (h1) with words\": markup h1; on /company",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-cddf3cee": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-cddf3cee \"/insights/ai-adoption-claims\" \"SITE-15 /insights/ai-adoption-claims has no main heading (h1) with words\": markup h1; on /insights/ai-adoption-claims"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 154,
+          "fact": "audit SITE-15-cddf3cee \"/insights/ai-adoption-claims\" \"SITE-15 /insights/ai-adoption-claims has no main heading (h1) with words\": markup h1; on /insights/ai-adoption-claims",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-d75867c4": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-d75867c4 \"/privacy-policy\" \"SITE-15 /privacy-policy has no main heading (h1) with words\": markup h1; on /privacy-policy"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 164,
+          "fact": "audit SITE-15-d75867c4 \"/privacy-policy\" \"SITE-15 /privacy-policy has no main heading (h1) with words\": markup h1; on /privacy-policy",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-e609e419": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-e609e419 \"/case-studies/bellhop\" \"SITE-15 /case-studies/bellhop has no main heading (h1) with words\": markup h1; on /case-studies/bellhop"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 173,
+          "fact": "audit SITE-15-e609e419 \"/case-studies/bellhop\" \"SITE-15 /case-studies/bellhop has no main heading (h1) with words\": markup h1; on /case-studies/bellhop",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-15-ffaee1b2": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-15-ffaee1b2 \"/\" \"SITE-15 / has no main heading (h1) with words\": markup h1; on /"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site15AuditTest.java",
+          "line": 183,
+          "fact": "audit SITE-15-ffaee1b2 \"/\" \"SITE-15 / has no main heading (h1) with words\": markup h1; on /",
+          "why": "the crawl found it (SITE-15); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-24-7ea5b451": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-24-7ea5b451 \"x-frame-options\" \"SITE-24 x-frame-options no page sends it\": header / x-frame-options unframed"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site24AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-24-7ea5b451 \"x-frame-options\" \"SITE-24 x-frame-options no page sends it\": header / x-frame-options unframed",
+          "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-24-cad315d8": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-24-cad315d8 \"content-security-policy\" \"SITE-24 content-security-policy no page sends it\": header / content-security-policy absent"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site24AuditTest.java",
+          "line": 39,
+          "fact": "audit SITE-24-cad315d8 \"content-security-policy\" \"SITE-24 content-security-policy no page sends it\": header / content-security-policy absent",
+          "why": "the crawl found it (SITE-24); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:SITE-25-16bb9fb7": {
+      "kind": "audit",
+      "why": "the crawl found it (SITE-25); a test re-checks it firmly, and the ledger says what is expected",
+      "facts": [
+        "audit SITE-25-16bb9fb7 \"server\" \"SITE-25 server says `Framer/4dbe766`\": header /insights/building-ai-for-insurance server versioned"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/audit/Site25AuditTest.java",
+          "line": 30,
+          "fact": "audit SITE-25-16bb9fb7 \"server\" \"SITE-25 server says `Framer/4dbe766`\": header /insights/building-ai-for-insurance server versioned",
+          "why": "the crawl found it (SITE-25); a test re-checks it firmly, and the ledger says what is expected"
+        }
+      ]
+    },
+    "audit:broken": {
+      "kind": "audit",
+      "why": "the statuses a broken link answers, rendered so no back end decides them",
+      "facts": [
+        "audit broken 402, 404, 406, 409-428, 430-450, 452-498, 500-599"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/Audit.java",
+          "line": 30,
+          "fact": "audit broken 402, 404, 406, 409-428, 430-450, 452-498, 500-599",
+          "why": "the statuses a broken link answers, rendered so no back end decides them"
+        }
+      ]
+    },
+    "audit:version": {
+      "kind": "audit",
+      "why": "what a header announcing a version is, rendered so no back end decides it",
+      "facts": [
+        "audit version (?:^|[\\s/(]|\\bv)\\d"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/main/java/ai/strala/tests/core/Versions.java",
+          "line": 14,
+          "fact": "audit version (?:^|[\\s/(]|\\bv)\\d",
+          "why": "what a header announcing a version is, rendered so no back end decides it"
+        }
+      ]
+    },
+    "audit:unchecked:SITE-39": {
+      "kind": "audit",
+      "why": "unconfirmed by construction: the other site did not answer the crawler",
+      "facts": [
+        "audit unchecked SITE-39"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/Audit.java",
+          "line": 33,
+          "fact": "audit unchecked SITE-39",
+          "why": "unconfirmed by construction: the other site did not answer the crawler"
+        }
+      ]
+    },
+    "family:audit": {
+      "kind": "family",
+      "why": "a suite built with --audit: the audit tests run when asked for by name, never retried",
+      "facts": [
+        "family audit: on request; kind audit"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/framework/Family.java",
+          "line": 72,
+          "fact": "family audit: on request; kind audit",
+          "why": "a suite built with --audit: the audit tests run when asked for by name, never retried"
+        }
+      ]
+    },
+    "tests:switch": {
+      "kind": "tests",
+      "why": "every test carries a boolean disabled, written false: flipped to true, the test is skipped, never passed; a rebuild writes it false again",
+      "facts": [
+        "tests switch disabled false"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/ai/strala/tests/cases/signin/UserSignInTest.java",
+          "line": 28,
+          "fact": "tests switch disabled false",
+          "why": "every test carries a boolean disabled, written false: flipped to true, the test is skipped, never passed; a rebuild writes it false again"
+        }
+      ]
+    },
+    "test:link:/": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link / was 200 from /, /careers, /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 3,
+          "fact": "test link / was 200 from /, /careers, /case-studies",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/careers": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /careers was 200 from /, /careers, /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 4,
+          "fact": "test link /careers was 200 from /, /careers, /case-studies",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/case-studies": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /case-studies was 200 from /, /careers, /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 5,
+          "fact": "test link /case-studies was 200 from /, /careers, /case-studies",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/insights": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /insights was 200 from /, /careers, /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 6,
+          "fact": "test link /insights was 200 from /, /careers, /case-studies",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/media": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /media was 200 from /, /careers, /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 7,
+          "fact": "test link /media was 200 from /, /careers, /case-studies",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/contact-us": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /contact-us was 200 from /, /careers, /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 8,
+          "fact": "test link /contact-us was 200 from /, /careers, /case-studies",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/privacy-policy": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /privacy-policy was 200 from /, /careers, /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 9,
+          "fact": "test link /privacy-policy was 200 from /, /careers, /case-studies",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/tos": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /tos was 200 from /, /careers, /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 10,
+          "fact": "test link /tos was 200 from /, /careers, /case-studies",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/company": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /company was 200 from /, /careers, /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 11,
+          "fact": "test link /company was 200 from /, /careers, /case-studies",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/case-studies/automotive": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /case-studies/automotive was 200 from /case-studies, /case-studies/automotive"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 12,
+          "fact": "test link /case-studies/automotive was 200 from /case-studies, /case-studies/automotive",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/insights/unit-economics-self-storage-tenant-protection-claims": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /insights/unit-economics-self-storage-tenant-protection-claims was 200 from /insights, /insights/unit-economics-self-storage-tenant-protection-claims"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 13,
+          "fact": "test link /insights/unit-economics-self-storage-tenant-protection-claims was 200 from /insights, /insights/unit-economics-self-storage-tenant-protection-claims",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/case-studies/foxquilt": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /case-studies/foxquilt was 200 from /case-studies, /case-studies/foxquilt"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 14,
+          "fact": "test link /case-studies/foxquilt was 200 from /case-studies, /case-studies/foxquilt",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/insights/ai-adoption-claims": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /insights/ai-adoption-claims was 200 from /insights, /insights/ai-adoption-claims"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 15,
+          "fact": "test link /insights/ai-adoption-claims was 200 from /insights, /insights/ai-adoption-claims",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/tpa": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /tpa was 200 from /, /tpa"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 16,
+          "fact": "test link /tpa was 200 from /, /tpa",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/ai-first-organization": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /ai-first-organization was 200 from /insights, /insights/unit-economics-self-storage-tenant-protection-claims, /ai-first-organization"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 17,
+          "fact": "test link /ai-first-organization was 200 from /insights, /insights/unit-economics-self-storage-tenant-protection-claims, /ai-first-organization",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/case-studies/bellhop": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /case-studies/bellhop was 200 from /, /case-studies, /tpa"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 18,
+          "fact": "test link /case-studies/bellhop was 200 from /, /case-studies, /tpa",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:link:/insights/building-ai-for-insurance": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /insights/building-ai-for-insurance was 200 from /insights, /insights/building-ai-for-insurance"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 19,
+          "fact": "test link /insights/building-ai-for-insurance was 200 from /insights, /insights/building-ai-for-insurance",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
+    "test:external:https://trust.strala.ai/": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://trust.strala.ai/ was 200 alive from /, /careers, /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 3,
+          "fact": "test external link https://trust.strala.ai/ was 200 alive from /, /careers, /case-studies",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/company/strala-group/": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://www.linkedin.com/company/strala-group/ was 200 alive from /, /careers, /case-studies"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 4,
+          "fact": "test external link https://www.linkedin.com/company/strala-group/ was 200 alive from /, /careers, /case-studies",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/9314b850-7427-4ce0-b925-419308e44469": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/9314b850-7427-4ce0-b925-419308e44469 was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 5,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/9314b850-7427-4ce0-b925-419308e44469 was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/63329db5-4e2f-48f9-9bcd-29e657181cf8": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/63329db5-4e2f-48f9-9bcd-29e657181cf8 was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 6,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/63329db5-4e2f-48f9-9bcd-29e657181cf8 was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/ff4752ef-4866-4a3a-b40f-8f25f558edb8": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/ff4752ef-4866-4a3a-b40f-8f25f558edb8 was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 7,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/ff4752ef-4866-4a3a-b40f-8f25f558edb8 was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/5dde74df-eee4-4fee-87e5-c8a19a7a975b": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/5dde74df-eee4-4fee-87e5-c8a19a7a975b was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 8,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/5dde74df-eee4-4fee-87e5-c8a19a7a975b was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/efa58c03-377d-4f72-92e0-f94b1e19a4d2": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/efa58c03-377d-4f72-92e0-f94b1e19a4d2 was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 9,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/efa58c03-377d-4f72-92e0-f94b1e19a4d2 was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/4c234cbb-477d-4caf-b35f-6518f5eb244e": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/4c234cbb-477d-4caf-b35f-6518f5eb244e was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 10,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/4c234cbb-477d-4caf-b35f-6518f5eb244e was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/72d80516-55d8-477e-b67b-46d9285ec297": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/72d80516-55d8-477e-b67b-46d9285ec297 was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 11,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/72d80516-55d8-477e-b67b-46d9285ec297 was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/7b09064b-111f-4ebd-87d3-05647b7ce4f1": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/7b09064b-111f-4ebd-87d3-05647b7ce4f1 was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 12,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/7b09064b-111f-4ebd-87d3-05647b7ce4f1 was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/de99d6dc-3701-43f3-b759-37f5b141be55": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/de99d6dc-3701-43f3-b759-37f5b141be55 was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 13,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/de99d6dc-3701-43f3-b759-37f5b141be55 was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/26897d85-2621-43e5-b868-56bbe82cf8ef": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/26897d85-2621-43e5-b868-56bbe82cf8ef was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 14,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/26897d85-2621-43e5-b868-56bbe82cf8ef was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/4f40b2ca-7e81-45ec-ba3a-e62136410184": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/4f40b2ca-7e81-45ec-ba3a-e62136410184 was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 15,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/4f40b2ca-7e81-45ec-ba3a-e62136410184 was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/cd1594a6-1912-420d-801a-5e056274bf39": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/cd1594a6-1912-420d-801a-5e056274bf39 was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 16,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/cd1594a6-1912-420d-801a-5e056274bf39 was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai/0b76328f-8147-4cc8-8bb0-ddd3284804fb": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai/0b76328f-8147-4cc8-8bb0-ddd3284804fb was 200 alive from /careers"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 17,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai/0b76328f-8147-4cc8-8bb0-ddd3284804fb was 200 alive from /careers",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://insurtech.podbean.com/e/how-one-gl-program-cut-claims-cycle-time-by-two-thirds/": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://insurtech.podbean.com/e/how-one-gl-program-cut-claims-cycle-time-by-two-thirds/ was 200 alive from /media"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 18,
+          "fact": "test external link https://insurtech.podbean.com/e/how-one-gl-program-cut-claims-cycle-time-by-two-thirds/ was 200 alive from /media",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://fintech.tv/insurers-are-shifting-from-buying-ai-demos-to-buying-claims-outcomes/": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://fintech.tv/insurers-are-shifting-from-buying-ai-demos-to-buying-claims-outcomes/ was 200 alive from /media"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 19,
+          "fact": "test external link https://fintech.tv/insurers-are-shifting-from-buying-ai-demos-to-buying-claims-outcomes/ was 200 alive from /media",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://iloveclaims.com/claims_essentials/claimstech-the-pitch-2025-strala-reimagining-the-tpa-model-with-ai-powered-claims-resolution/": {
+      "kind": "test",
+      "why": "it answered 502 after the crawl: already broken, listed as known",
+      "facts": [
+        "test external link https://iloveclaims.com/claims_essentials/claimstech-the-pitch-2025-strala-reimagining-the-tpa-model-with-ai-powered-claims-resolution/ was 502 broken from /media"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 20,
+          "fact": "test external link https://iloveclaims.com/claims_essentials/claimstech-the-pitch-2025-strala-reimagining-the-tpa-model-with-ai-powered-claims-resolution/ was 502 broken from /media",
+          "why": "it answered 502 after the crawl: already broken, listed as known"
+        }
+      ]
+    },
+    "test:external:https://soundcloud.com/acdcorp/focus-on-claims-an-interview-with-timon-gregg-of-strala-ai-1": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://soundcloud.com/acdcorp/focus-on-claims-an-interview-with-timon-gregg-of-strala-ai-1 was 200 alive from /media"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 21,
+          "fact": "test external link https://soundcloud.com/acdcorp/focus-on-claims-an-interview-with-timon-gregg-of-strala-ai-1 was 200 alive from /media",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://open.spotify.com/episode/6tkwcsnoEFg08Ma1Gu6mMv": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://open.spotify.com/episode/6tkwcsnoEFg08Ma1Gu6mMv was 200 alive from /media"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 22,
+          "fact": "test external link https://open.spotify.com/episode/6tkwcsnoEFg08Ma1Gu6mMv was 200 alive from /media",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://www.buzzsprout.com/87086/episodes/16442178-timon-gregg-co-founder-at-strala-pir-ep-622": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://www.buzzsprout.com/87086/episodes/16442178-timon-gregg-co-founder-at-strala-pir-ep-622 was 200 alive from /media"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 23,
+          "fact": "test external link https://www.buzzsprout.com/87086/episodes/16442178-timon-gregg-co-founder-at-strala-pir-ep-622 was 200 alive from /media",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/in/timon-gregg/": {
+      "kind": "test",
+      "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing",
+      "facts": [
+        "test external link https://www.linkedin.com/in/timon-gregg/ was 999 barred from /company"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 24,
+          "fact": "test external link https://www.linkedin.com/in/timon-gregg/ was 999 barred from /company",
+          "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/in/armandoschmid/": {
+      "kind": "test",
+      "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing",
+      "facts": [
+        "test external link https://www.linkedin.com/in/armandoschmid/ was 999 barred from /company"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 25,
+          "fact": "test external link https://www.linkedin.com/in/armandoschmid/ was 999 barred from /company",
+          "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/in/tom-mallen-617126163/": {
+      "kind": "test",
+      "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing",
+      "facts": [
+        "test external link https://www.linkedin.com/in/tom-mallen-617126163/ was 999 barred from /company"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 26,
+          "fact": "test external link https://www.linkedin.com/in/tom-mallen-617126163/ was 999 barred from /company",
+          "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/in/ryanstokes7/": {
+      "kind": "test",
+      "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing",
+      "facts": [
+        "test external link https://www.linkedin.com/in/ryanstokes7/ was 999 barred from /company"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 27,
+          "fact": "test external link https://www.linkedin.com/in/ryanstokes7/ was 999 barred from /company",
+          "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/in/nathan-clay-mba-2819b0102/": {
+      "kind": "test",
+      "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing",
+      "facts": [
+        "test external link https://www.linkedin.com/in/nathan-clay-mba-2819b0102/ was 999 barred from /company"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 28,
+          "fact": "test external link https://www.linkedin.com/in/nathan-clay-mba-2819b0102/ was 999 barred from /company",
+          "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
+        }
+      ]
+    },
+    "test:external:https://www.linkedin.com/in/clark-dubin/": {
+      "kind": "test",
+      "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing",
+      "facts": [
+        "test external link https://www.linkedin.com/in/clark-dubin/ was 999 barred from /company"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 29,
+          "fact": "test external link https://www.linkedin.com/in/clark-dubin/ was 999 barred from /company",
+          "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
+        }
+      ]
+    },
+    "test:external:https://jobs.ashbyhq.com/strala-ai": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link https://jobs.ashbyhq.com/strala-ai was 200 alive from /company"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 30,
+          "fact": "test external link https://jobs.ashbyhq.com/strala-ai was 200 alive from /company",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    }
+  }
+}

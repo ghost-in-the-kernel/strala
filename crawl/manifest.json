@@ -1,0 +1,50 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "fe83819d720676e5eac20d7ce5b746d777363f02",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-18T02:36:03.275Z",
+  "command": "suite-builder build https://strala.ai/",
+  "templates": "crawl/strala.ai.templates.json",
+  "crawl": "crawl/strala.ai.crawl.json",
+  "crawlFileSaved": "2026-12-18T02:36:02.878Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "e9c95a02f585b478",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ],
+  "flags": {},
+  "flagsBy": "1.39.0",
+  "flagsVersion": 1
+}

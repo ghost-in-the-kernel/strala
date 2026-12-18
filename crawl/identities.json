@@ -1,0 +1,175 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/careers",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "CareersPage",
+      "patterns": [
+        "/careers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/case-studies",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "CaseStudiesPage",
+      "patterns": [
+        "/case-studies"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/insights",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "InsightsPage",
+      "patterns": [
+        "/insights"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/media",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "MediaPage",
+      "patterns": [
+        "/media"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/contact-us",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "ContactUsPage",
+      "patterns": [
+        "/contact-us"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/privacy-policy",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "PrivacyPolicyPage",
+      "patterns": [
+        "/privacy-policy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/tos",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "TosPage",
+      "patterns": [
+        "/tos"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/company",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "CompanyPage",
+      "patterns": [
+        "/company"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/case-studies/*",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "CaseStudyPage",
+      "patterns": [
+        "/case-studies/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/insights/*",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "InsightPage",
+      "patterns": [
+        "/insights/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/tpa",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "TpaPage",
+      "patterns": [
+        "/tpa"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    },
+    {
+      "id": "type:/ai-first-organization",
+      "kind": "page-type",
+      "introducedAt": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197",
+      "cls": "AiFirstOrganizationPage",
+      "patterns": [
+        "/ai-first-organization"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e9c95a02f585b4788038f8a081a610297abcce5741cf556ec215d5fd95b29197"
+      }
+    }
+  ]
+}
